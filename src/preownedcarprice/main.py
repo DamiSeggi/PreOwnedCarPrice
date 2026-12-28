@@ -1,10 +1,9 @@
-import pandas as pd
 from sklearn.model_selection import train_test_split
-from data_preparation import get_features_and_target
+from data_preparation import get_features_and_target, load_data
 from train import get_mae, train_model
 
 # Load data from dataset
-used_car_data = pd.read_csv("./vehicles.csv")
+used_car_data = load_data()
 
 # Prepare features and target
 X, y = get_features_and_target(used_car_data)

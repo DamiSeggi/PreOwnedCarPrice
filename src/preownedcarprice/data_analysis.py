@@ -1,4 +1,4 @@
-import pandas as pd
+from data_preparation import load_data
 
 
 # Analysing the data
@@ -17,7 +17,7 @@ def analyse_dataset(used_car_data):
 
 if __name__ == "__main__":
     # Load data from dataset
-    used_car_data = pd.read_csv("./vehicles.csv")
+    used_car_data = load_data()
 
     print("Dataset overview:")
     analyse_dataset(used_car_data)

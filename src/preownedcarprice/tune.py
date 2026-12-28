@@ -1,7 +1,6 @@
-import pandas as pd
 from sklearn.model_selection import train_test_split
 
-from data_preparation import get_features_and_target
+from data_preparation import get_features_and_target, load_data
 from train import get_mae, train_model
 
 LEAF_NODE_OPTIONS = [100, 1000, 10000, 50000, 100000]
@@ -25,7 +24,7 @@ def find_best_leaf_nodes(train_X, val_X, train_y, val_y):
 
 if __name__ == "__main__":
     # Load and prepare data
-    used_car_data = pd.read_csv("./vehicles.csv")
+    used_car_data = load_data()
     X, y = get_features_and_target(used_car_data)
     train_X, val_X, train_y, val_y = train_test_split(X, y, random_state=0)
 
