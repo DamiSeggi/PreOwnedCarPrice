@@ -1,0 +1,20 @@
+[project]
+name = "preownedcarprice"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "DamiSeggi",email = "damiansegginger@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas (>=3.1.2,<4.0.0)",
+    "scikit-learn (>=1.10.0,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "preownedcarprice", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

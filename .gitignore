@@ -1,0 +1,8 @@
+.DS_Store
+
+# Data source: https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data
+vehicles.csv
+
+# Python
+__pycache__/
+.venv/
